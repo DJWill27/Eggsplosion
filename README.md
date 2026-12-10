@@ -3,13 +3,13 @@
 
 Thanks for reading my code!! **:)**
 
-**Eggsplosion** is an MS-paint-styled action game built with the popular **python** library **pygame**. **Fight** enemies, get upgrades, and try to become **OP**!!
+**Eggsplosion** is an MS-paint-styled action game built with the popular **Python** library **Pygame**. **Fight** enemies, get upgrades, and try to become **OP**!!
 
 ## Features:
 - Combat
 - Enemies
 - Upgrades
-- High quality audio
+- High-quality audio
 - Custom art
 
 ## Built With:
@@ -21,25 +21,25 @@ Thanks for reading my code!! **:)**
 1. Download or clone this repository.
 2. Install **Python 3**.
 3. Install **Pygame**:
-   `pip install pygame` in the **terminal**.
+   `pip install pygame` in a **terminal**.
 4. Run the **.py** file.
 
 ## Project Structure
 
 ```text
 Eggsplosion/
-|── eggsplosion.py
-|── images/
-|── sounds/
-|── fonts/
+├── eggsplosion.py <<< Right click and select edit with <your text editor> (this could be Notepad++, notepad, VS code, etc.)
+├── images/
+├── sounds/
+└── fonts/
 ```
 
 ## License
 
 This project is licensed under the MIT License.
 
-## 👨‍💻 Developer
+## Developer
 
-Created by _**DJWill27**_.
+Created by **DJWill27**.
 
 Thanks for checking out **Eggsplosion**!!
