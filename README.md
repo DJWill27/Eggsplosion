@@ -1,14 +1,12 @@
 # **Eggsplosion**
 **Made by DJWill27**
 
-Thanks for reading my code!! **:)**
-
-**Eggsplosion** is an MS-paint-styled action game built with the popular **Python** library **Pygame**. **Fight** enemies, get upgrades, and try to become **OP**!!
+**Eggsplosion** is an MS-paint-pixel-styled action game built with the popular **Python** library **Pygame**. **Fight** enemies, get upgrades, and try to become **OP**!!
 
 ## Features:
-- Combat
-- Enemies
-- Upgrades
+- **_Awesome_** Combat
+- **Evil** Enemies
+- **_Sick_** Upgrades
 - High-quality audio
 - Custom art
 
