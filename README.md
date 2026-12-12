@@ -1,13 +1,14 @@
-# **Eggsplosion**
+# **Egg On The Moon**
 **Made by DJWill27**
 
-**Eggsplosion** is an MS-paint-pixel-styled action game built with the popular **Python** library **Pygame**. **Fight** enemies, get upgrades, and try to become **OP**!!
+**Egg On The Moon** is an MS-paint-pixel-styled action game built with the popular **Python** library **Pygame**. **Fight** enemies, get upgrades, and try to become **OP**!!
 
 ## Features:
 - **_Awesome_** Combat
 - **Evil** Enemies
 - **_Sick_** Upgrades
 - High-quality audio
+- **_Fantastic_** hats
 - Custom art
 
 ## Built With:
@@ -25,8 +26,8 @@
 ## Project Structure
 
 ```text
-Eggsplosion/
-├── eggsplosion.py <<< Right click and select edit with <your text editor> (this could be Notepad++, notepad, VS code, etc.)
+Egg On The Moon/
+├── eotm.py <<< Right click and select edit with <your text editor> (this could be Notepad++, notepad, VS code, etc.)
 ├── images/
 ├── sounds/
 └── fonts/
@@ -40,4 +41,4 @@ This project is licensed under the MIT License.
 
 Created by **DJWill27**.
 
-Thanks for checking out **Eggsplosion**!!
+Thanks for checking out **Egg On The Moon**!!
